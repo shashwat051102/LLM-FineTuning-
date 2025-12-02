@@ -1,0 +1,21 @@
+datasets:
+  - name: Salesforce/wikitext
+    config: wikitext-103-raw-v1
+  - name: ag_news
+    config: null
+  - name: yelp_review_full
+    config: null
+  - name: cnn_dailymail
+    config: 3.0.0
+  - name: squad
+    config: null
+  - name: allenai/ai2_arc
+    config: ARC-Challenge
+  - name: imdb
+    config: null
+  - name: multi_news
+    config: null
+  - name: billsum
+    config: null
+  - name: scientific_papers
+    config: arxiv

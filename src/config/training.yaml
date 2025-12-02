@@ -1,0 +1,29 @@
+epochs: 3
+batch_size: 4
+learning_rate: 5e-5
+grad_accum: 2
+model: EleutherAI/gpt-neo-125M
+lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.1
+target_modules:
+  - q_proj
+  - v_proj
+weight_decay: 0.01
+warmup_steps: 200
+max_seq_length: 256
+seed: 42
+max_samples_per_dataset: 10000
+precision: float16
+max_grad_norm: 1.0
+enable_wandb: true
+wandb:
+  project: neo-lora-training
+  entity: null
+output_dir: checkpoints
+save_best: true
+sample_prompts:
+  - Once upon a time
+  - The future of artificial intelligence
+  - In a world where
