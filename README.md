@@ -13,8 +13,6 @@ This repository provides a reproducible pipeline for fine tuning a causal langua
 
 ## Quick Start (Windows PowerShell)
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
